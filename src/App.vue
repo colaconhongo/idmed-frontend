@@ -23,7 +23,7 @@
                 <q-separator spaced />
                 <div class="justify-left q-pb-lg">
                   <q-avatar square :size="'230px'">
-                    <q-img src="~assets/pepfar-new-logo.jpeg" />
+                    <q-img src="~assets/usa-new-logo.png" />
                   </q-avatar>
                 </div>
               </div>

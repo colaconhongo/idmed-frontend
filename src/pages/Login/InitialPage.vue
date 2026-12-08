@@ -104,7 +104,7 @@
               </div>
                <div class="q-pb-md">
                 <q-avatar square size="190px" style="opacity: 40%">
-                  <q-img src="~assets/pepfar-new-logo.jpeg"/>
+                  <q-img src="~assets/usa-new-logo.png"/>
                 </q-avatar>
               </div>
               </div>

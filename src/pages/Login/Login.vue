@@ -228,7 +228,7 @@
                       :size="!isMobile ? '190px' : '90px'"
                       style="opacity: 40%"
                     >
-                      <q-img src="~assets/pepfar-new-logo.jpeg" />
+                      <q-img src="~assets/usa-new-logo.png" />
                     </q-avatar>
                   </div>
                 </div>
